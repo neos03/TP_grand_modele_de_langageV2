@@ -1,0 +1,50 @@
+PARTIE 5 - TRACE TEXTE
+
+Tour 1 question: On est 2, on veut des suggestions entree + plat.
+Tour 1 reponse:
+Voici deux propositions de menus complets pour deux personnes :
+
+--- 
+Option 1 :
+*   Entrée : Salade provençale (7.5 euros/personne)
+*   Plat : Poulet grillé (13.5 euros/personne)
+Coût total pour 2 personnes : 42.0 euros
+
+---
+Option 2 :
+*   Entrée : Soupe de légumes (6.0 euros/personne)
+*   Plat : Riz safrané légumes (11.0 euros/personne)
+Coût total pour 2 personnes : 34.0 euros
+
+J'espère que ces suggestions vous conviennent !
+
+Tour 2 question: Finalement on remplace un plat par une option sans gluten.
+Tour 2 reponse:
+Voici deux propositions de menus complets pour deux personnes avec une option sans gluten :
+
+--- 
+Option 1 (avec Poisson du Jour sans gluten) :
+*   Entrée : Salade provençale (7.5 euros/personne)
+*   Plat : Poisson du jour (14.5 euros/personne)
+Coût total pour 2 personnes : 44.0 euros
+
+---
+Option 2 (avec Riz safrané légumes sans gluten) :
+*   Entrée : Soupe de légumes (6.0 euros/personne)
+*   Plat : Riz safrané légumes (11.0 euros/personne)
+Coût total pour 2 personnes : 34.0 euros
+
+J'espère que ces suggestions vous conviennent mieux !
+
+Tour 3 question: Parfait, donne maintenant l'addition totale.
+Tour 3 reponse:
+Voici l'addition totale pour les deux options de menu proposées pour deux personnes :
+
+---
+Option 1 (avec Salade provençale et Poisson du jour) :
+*   Coût total pour 2 personnes : 44.0 euros
+
+---
+Option 2 (avec Soupe de légumes et Riz safrané légumes) :
+*   Coût total pour 2 personnes : 34.0 euros
+---
